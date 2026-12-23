@@ -20,7 +20,7 @@ The demo store is a made-up electronics shop called TechGear. Its shipping, retu
 
 ## Run it
 
-You need Node.js 20.19 or newer, a PostgreSQL database and an OpenAI API key.
+You need Node.js 20.19+ or 22.12+, a PostgreSQL database and an OpenAI API key.
 
 ```sh
 git clone https://github.com/kampitojha/Spur_Assighment.git
