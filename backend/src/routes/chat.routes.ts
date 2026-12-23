@@ -36,7 +36,7 @@ router.post('/message', async (req: Request, res: Response) => {
       sessionId,
     });
 
-    res.json(response);
+    return res.json(response);
   } catch (error: any) {
     console.error('Chat error:', error);
 
@@ -54,7 +54,7 @@ router.post('/message', async (req: Request, res: Response) => {
     }
 
     // Generic error
-    res.status(500).json({
+    return res.status(500).json({
       error: 'An error occurred processing your message. Please try again.',
     });
   }
@@ -75,7 +75,7 @@ router.get('/history/:sessionId', async (req: Request, res: Response) => {
     }
 
     const history = await chatService.getHistory(sessionId);
-    res.json(history);
+    return res.json(history);
   } catch (error: any) {
     console.error('History error:', error);
 
@@ -85,7 +85,7 @@ router.get('/history/:sessionId', async (req: Request, res: Response) => {
       });
     }
 
-    res.status(500).json({
+    return res.status(500).json({
       error: 'An error occurred fetching conversation history.',
     });
   }

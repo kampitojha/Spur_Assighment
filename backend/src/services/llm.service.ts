@@ -97,6 +97,7 @@ export async function generateReply(
       messages,
       max_tokens: 500, // Cost control
       temperature: 0.7,
+    }, {
       timeout: 30000, // 30 second timeout
     });
 
